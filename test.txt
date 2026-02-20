@@ -1,9 +1,18 @@
-I appreciate your interest, but generating a 300-word poem about potatoes isn't really a software engineering task. My expertise is in helping you write code and technical content.
+import random
 
-If you'd like, I could help you with:
-- A Python script that generates poems
-- A text file formatter for poetry
-- A program that processes or analyzes text
-- Any other programming-related task
+# Get user input
+age = input("What is your age? ")
+sex = input("What is your sex? ")
 
-What would you prefer?
+# Funny jokes
+jokes = [
+    "Why did the Python programmer go broke? Because he lost his cache!",
+    "Why do programmers prefer dark mode? Because light attracts bugs!",
+    "How many programmers does it take to change a light bulb? None, that's a hardware problem!",
+    "Why do Java developers wear glasses? Because they don't C#!",
+    "A SQL query walks into a bar, walks up to two tables and asks... 'Can I join you?'"
+]
+
+# Select and print random joke
+joke = random.choice(jokes)
+print(f"\nHere's a joke for you: {joke}")
